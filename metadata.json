@@ -1,0 +1,7 @@
+{
+  "name": "Reckgreen AI",
+  "description": "Your Google Ad Growth Partner. Chat with our AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
